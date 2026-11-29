@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="분류가 바뀌었을 때 한국은 변경일부터 새 분류를 적용하되 변경일부터 30일이 지나기 전에 선적된 물품은 유리하면 종전 분류를 쓰고, 미국은 60일 이상 유효했던 결정을 바꾸면 최종 공고일부터 60일 뒤에 반입된 물품부터 적용한다는 비교표">
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h { font-size: 19px; font-weight: 700; fill: #1b2733; }
+    .s { font-size: 13.5px; fill: #2a3542; }
+    .c { font-size: 12.5px; fill: #5b6b7a; }
+    .w { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect width="720" height="380" fill="#ffffff"/>
+  <text class="t h" x="30" y="36">분류가 바뀌면 언제 들어온 물건부터 적용하나</text>
+
+  <rect x="30" y="58" width="320" height="40" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="190" y="84" text-anchor="middle">한국</text>
+  <rect x="370" y="58" width="320" height="40" rx="8" fill="#b4531a"/>
+  <text class="t w" x="530" y="84" text-anchor="middle">미국</text>
+
+  <rect x="30" y="106" width="320" height="76" rx="8" fill="#eaf0f6"/>
+  <text class="t s" x="48" y="130">통지받은 날과 고시·공표일 중</text>
+  <text class="t s" x="48" y="150">빠른 날을 변경일로 보고</text>
+  <text class="t s" x="48" y="170">그날부터 새 분류를 적용한다</text>
+
+  <rect x="370" y="106" width="320" height="76" rx="8" fill="#f7e8dd"/>
+  <text class="t s" x="388" y="130">60일 이상 유효했던 결정을 바꿀 때는</text>
+  <text class="t s" x="388" y="150">세관 공보에 안을 올려 30일 의견을 받고</text>
+  <text class="t s" x="388" y="170">최종 공고를 다시 낸다</text>
+
+  <rect x="30" y="192" width="320" height="76" rx="8" fill="#eaf0f6"/>
+  <text class="t s" x="48" y="216">변경일부터 30일이 지나기 전에</text>
+  <text class="t s" x="48" y="236">선적된 물품은 종전 분류가</text>
+  <text class="t s" x="48" y="256">유리하면 종전 분류를 쓴다</text>
+
+  <rect x="370" y="192" width="320" height="76" rx="8" fill="#f7e8dd"/>
+  <text class="t s" x="388" y="216">최종 공고일부터 60일 뒤에</text>
+  <text class="t s" x="388" y="236">반입된 물품부터 적용하고</text>
+  <text class="t s" x="388" y="256">본인이 원하면 공고일부터 쓸 수 있다</text>
+
+  <rect x="30" y="278" width="660" height="44" rx="8" fill="#eaf0f6"/>
+  <text class="t s" x="48" y="305">한국은 거짓 자료를 내서 결정된 분류가 그 이유로 바뀌면 이미 수리된 신고에도 거슬러 적용한다</text>
+
+  <text class="t c" x="30" y="350">출처: 관세법 제87조 제4항, 미국 연방규정집 19 CFR 177.12 (b)·(e)</text>
+  <text class="t c" x="30" y="368">기준: 관세법은 시행 2024년 1월 1일 법률 제19924호, 연방규정집은 2026년 11월 1일 판</text>
+</svg>

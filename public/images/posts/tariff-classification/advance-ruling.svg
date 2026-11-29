@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="수출입신고 전에 품목분류 사전심사를 신청하면 관세청장이 통지하고, 통지받은 날부터 30일 안에 재심사를 신청할 수 있으며, 결과는 고시 또는 공표되고 세관장은 같은 물품에 그 내용대로 분류를 적용해야 한다는 절차도">
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h { font-size: 19px; font-weight: 700; fill: #1b2733; }
+    .s { font-size: 13.5px; fill: #2a3542; }
+    .c { font-size: 12.5px; fill: #5b6b7a; }
+    .w { font-size: 14.5px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #dce8f4; }
+    .lbl { font-size: 12.5px; font-weight: 700; fill: #2f6fb5; }
+  </style>
+  <rect width="720" height="360" fill="#ffffff"/>
+  <text class="t h" x="30" y="36">신고하기 전에 분류를 미리 묻는 길</text>
+
+  <rect x="30" y="58" width="200" height="56" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="130" y="82" text-anchor="middle">사전심사 신청</text>
+  <text class="t wc" x="130" y="102" text-anchor="middle">수출입신고 전</text>
+
+  <path d="M236 86 H 268" stroke="#8aa3b8" stroke-width="2"/>
+  <path d="M262 81 l8 5 -8 5 z" fill="#8aa3b8"/>
+
+  <rect x="274" y="58" width="200" height="56" rx="8" fill="#eaf0f6"/>
+  <text class="t s" x="374" y="82" text-anchor="middle">관세청장이 심사해 통지</text>
+  <text class="t c" x="374" y="102" text-anchor="middle">자료가 모자라면 그 뜻을 통지</text>
+
+  <path d="M480 86 H 512" stroke="#8aa3b8" stroke-width="2"/>
+  <path d="M506 81 l8 5 -8 5 z" fill="#8aa3b8"/>
+
+  <rect x="518" y="58" width="172" height="56" rx="8" fill="#f7e8dd"/>
+  <text class="t s" x="604" y="82" text-anchor="middle" fill="#b4531a">30일 안에 재심사</text>
+  <text class="t c" x="604" y="102" text-anchor="middle">통지받은 날부터</text>
+
+  <rect x="30" y="140" width="660" height="1" fill="#eaf0f6"/>
+
+  <text class="t lbl" x="30" y="170">결과가 하는 일</text>
+  <rect x="30" y="182" width="320" height="60" rx="8" fill="#eaf0f6"/>
+  <text class="t s" x="48" y="206">품명·용도·규격과 함께 고시 또는 공표</text>
+  <text class="t c" x="48" y="228">영업 비밀이 들어가면 공표하지 않을 수 있다</text>
+
+  <rect x="370" y="182" width="320" height="60" rx="8" fill="#eaf0f6"/>
+  <text class="t s" x="388" y="206">세관장은 같은 물품이면 그대로 적용</text>
+  <text class="t c" x="388" y="228">분류가 바뀌기 전까지 효력이 있다</text>
+
+  <rect x="30" y="254" width="660" height="46" rx="8" fill="#f7e8dd"/>
+  <text class="t s" x="48" y="282" fill="#b4531a">신청이 없어도 관세청장이 신고된 물품의 분류를 직권으로 정할 수 있다</text>
+
+  <text class="t c" x="30" y="330">출처: 관세법 제86조 제1항·제2항·제3항·제4항·제5항·제7항·제9항</text>
+  <text class="t c" x="30" y="348">기준: 시행 2026년 8월 11일 법률 제21858호</text>
+</svg>
