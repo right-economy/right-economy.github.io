@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="관세법 제229조는 원산지를 전부 생산한 나라, 또는 본질적 특성을 부여할 정도의 실질적 가공이 최종 수행된 나라로 정하고 협정 물품은 기준을 따로 둔다">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 18px; font-weight: 700; fill: #1b2733; }
+    .lb { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .bd { font-size: 13.5px; fill: #2a3542; }
+    .c  { font-size: 12px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #e3edf7; }
+  </style>
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+  <text class="t h" x="36" y="40">원산지를 가리는 두 기준</text>
+  <text class="t c" x="36" y="62">관세법 제229조 제1항 · 구체 기준은 제2항에 따라 재정경제부령</text>
+
+  <rect x="36" y="84" width="300" height="92" rx="10" fill="#2f6fb5"/>
+  <text class="t w" x="186" y="116" text-anchor="middle">1호 · 전부 생산</text>
+  <text class="t wc" x="186" y="140" text-anchor="middle">물품의 전부를 생산·가공·제조한 나라</text>
+  <text class="t wc" x="186" y="160" text-anchor="middle">한 나라에서 끝나면 여기서 결정</text>
+
+  <rect x="384" y="84" width="300" height="92" rx="10" fill="#b4531a"/>
+  <text class="t w" x="534" y="116" text-anchor="middle">2호 · 실질적 가공</text>
+  <text class="t wc" x="534" y="140" text-anchor="middle">2개국 이상에 걸쳐 생산된 경우</text>
+  <text class="t wc" x="534" y="160" text-anchor="middle">본질적 특성을 줄 만한 공정의 최종 수행국</text>
+
+  <line x1="36" y1="208" x2="684" y2="208" stroke="#eaf0f6" stroke-width="2"/>
+
+  <rect x="36" y="228" width="648" height="56" rx="8" fill="#f7e8dd"/>
+  <text class="t lb" x="56" y="252">가공했어도 원산지가 안 바뀌는 자리</text>
+  <text class="t bd" x="56" y="272">수입 물품을 단순 가공해 표시를 손상·변형했으면 당초 원산지를 표시한다 (대외무역법 제33조 제2항)</text>
+
+  <rect x="36" y="300" width="648" height="56" rx="8" fill="#eaf0f6"/>
+  <text class="t lb" x="56" y="324">협정 물품은 기준이 따로 있다</text>
+  <text class="t bd" x="56" y="344">조약·협정 시행을 위해 필요하면 원산지 확인 기준을 재정경제부령으로 따로 정한다 (제229조 제3항)</text>
+
+  <text class="t c" x="36" y="380">출처: 관세법(시행 2026. 8. 11. 법률 제21858호) 제229조, 대외무역법(시행 2026. 10. 22. 법률 제21568호) 제33조</text>
+</svg>
