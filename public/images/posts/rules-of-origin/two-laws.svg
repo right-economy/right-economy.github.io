@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="세금에 쓰는 원산지는 관세법, 표시 의무는 대외무역법에 각각 들어 있고 위반 효과와 묻는 창구가 서로 다르다">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 18px; font-weight: 700; fill: #1b2733; }
+    .lb { font-size: 13px; font-weight: 700; fill: #5b6b7a; }
+    .bd { font-size: 13px; fill: #2a3542; }
+    .c  { font-size: 12px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="420" fill="#ffffff"/>
+  <text class="t h" x="36" y="40">원산지가 들어 있는 두 법</text>
+  <text class="t c" x="36" y="62">같은 물건을 놓고 목적이 다른 두 갈래가 동시에 돈다</text>
+
+  <rect x="36" y="84" width="312" height="40" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="192" y="110" text-anchor="middle">관세법</text>
+  <rect x="372" y="84" width="312" height="40" rx="8" fill="#b4531a"/>
+  <text class="t w" x="528" y="110" text-anchor="middle">대외무역법</text>
+
+  <text class="t lb" x="36" y="152">무엇에 쓰나</text>
+  <text class="t bd" x="36" y="174">관세 부과·징수, 통관, 확인요청 조사</text>
+  <text class="t bd" x="372" y="174">거래 질서와 생산자·소비자 보호를 위한 표시</text>
+  <line x1="36" y1="192" x2="684" y2="192" stroke="#eaf0f6" stroke-width="2"/>
+
+  <text class="t lb" x="36" y="220">안 맞으면</text>
+  <text class="t bd" x="36" y="242">표시가 거짓·미표시면 통관 불허 (제230조)</text>
+  <text class="t bd" x="372" y="242">시정조치 명령과 3억원 이하 과징금</text>
+  <text class="t bd" x="36" y="262">증명서를 안 내면 특혜·협력·편익관세 배제</text>
+  <text class="t bd" x="372" y="262">처분이 확정되면 위반자와 위반내용 공표</text>
+  <line x1="36" y1="280" x2="684" y2="280" stroke="#eaf0f6" stroke-width="2"/>
+
+  <text class="t lb" x="36" y="308">미리 물어볼 데</text>
+  <text class="t bd" x="36" y="330">원산지증명서와 확인자료로 세관장이 확인</text>
+  <text class="t bd" x="372" y="330">산업통상부장관에게 원산지 판정 요청</text>
+  <text class="t bd" x="372" y="350">불복은 통보일부터 30일, 결정 통보는 150일 안</text>
+
+  <rect x="36" y="368" width="648" height="2" fill="#eaf0f6"/>
+  <text class="t c" x="36" y="400">출처: 관세법 제229조·제230조·제232조, 대외무역법 제33조·제33조의2·제34조 · 기준: 2026년 11월 현행</text>
+</svg>

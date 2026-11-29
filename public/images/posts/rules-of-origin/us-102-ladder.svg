@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 460" width="720" height="460" role="img" aria-label="미국 19 CFR 102.11은 전부 획득, 국내 재료, 세번변경을 먼저 보고 안 되면 본질적 특성, 세트 규정, 마지막 생산국 순으로 내려간다">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 18px; font-weight: 700; fill: #1b2733; }
+    .n  { font-size: 13px; font-weight: 700; fill: #2f6fb5; }
+    .bd { font-size: 13.5px; fill: #2a3542; }
+    .sm { font-size: 12.5px; fill: #5b6b7a; }
+    .c  { font-size: 12px; fill: #5b6b7a; }
+    .lb { font-size: 13px; font-weight: 700; fill: #2a3542; }
+  </style>
+  <rect x="0" y="0" width="720" height="460" fill="#ffffff"/>
+  <text class="t h" x="36" y="40">미국 표시 규정의 판정 순서</text>
+  <text class="t c" x="36" y="62">19 CFR 102.11 · 앞 단계에서 정해지면 아래로 내려가지 않는다</text>
+
+  <rect x="36" y="84" width="648" height="62" rx="8" fill="#eaf0f6"/>
+  <text class="t n" x="56" y="106">(a)</text>
+  <text class="t bd" x="92" y="106">전부 획득·생산한 나라 · 전부 국내 재료로 생산 · 외국 재료가 102.20의 세번변경을 충족</text>
+  <text class="t sm" x="92" y="130">세번변경은 품목분류 번호를 기준으로 판정한다</text>
+
+  <rect x="72" y="158" width="612" height="52" rx="8" fill="#f2f6fa"/>
+  <text class="t n" x="92" y="180">(b)</text>
+  <text class="t bd" x="128" y="180">본질적 특성을 주는 단일 재료의 원산지</text>
+  <text class="t sm" x="128" y="200">그 재료가 섞여 식별이 어려우면 재고관리 방법으로 가린다</text>
+
+  <rect x="108" y="222" width="576" height="38" rx="8" fill="#f2f6fa"/>
+  <text class="t n" x="128" y="246">(c)</text>
+  <text class="t bd" x="164" y="246">세트·혼합물·복합물이면 동등하게 고려되는 모든 재료의 원산지</text>
+
+  <rect x="144" y="272" width="540" height="72" rx="8" fill="#f7e8dd"/>
+  <text class="t n" x="164" y="294">(d)</text>
+  <text class="t bd" x="200" y="294">경미한 가공만 거쳤으면 동등하게 고려되는 재료의 원산지</text>
+  <text class="t bd" x="200" y="314">단순조립이면 그 부품들의 원산지</text>
+  <text class="t bd" x="200" y="334">끝내 정해지지 않으면 마지막으로 생산이 이뤄진 나라</text>
+
+  <rect x="36" y="358" width="648" height="52" rx="8" fill="#ffffff" stroke="#8aa3b8" stroke-width="1.5"/>
+  <text class="t lb" x="56" y="380">같이 붙어 있는 두 수치</text>
+  <text class="t sm" x="56" y="400">단순조립은 체결재를 뺀 외국산 부품 5개 이하 · 세번변경을 못 거친 외국 재료는 가치의 7퍼센트까지 무시</text>
+
+  <text class="t c" x="36" y="440">출처: 19 CFR 102.1, 102.11, 102.13, 102.20 (eCFR 2026. 11. 1. 기준) · 제22류 물품은 10퍼센트, 일부 류는 적용 제외</text>
+</svg>
