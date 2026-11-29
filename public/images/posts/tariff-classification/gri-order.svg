@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 440" width="720" height="440" role="img" aria-label="품목분류는 호의 용어와 부·류의 주로 먼저 정하고, 그것으로 정해지지 않을 때만 가장 구체적인 호, 본질적 특성, 번호가 뒤인 호 순서로 내려간다는 흐름도">
+  <style>
+    .t { font-family: -apple-system, BlinkMacSystemFont, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h { font-size: 19px; font-weight: 700; fill: #1b2733; }
+    .s { font-size: 14px; fill: #2a3542; }
+    .c { font-size: 12.5px; fill: #5b6b7a; }
+    .w { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .ws { font-size: 13px; fill: #ffffff; }
+    .n { font-size: 13px; font-weight: 700; fill: #2f6fb5; }
+  </style>
+  <rect width="720" height="440" fill="#ffffff"/>
+  <text class="t h" x="30" y="36">세율을 붙일 호를 고르는 순서</text>
+
+  <rect x="30" y="56" width="660" height="62" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="48" y="82">통칙 1. 호의 용어와 관련 부·류의 주</text>
+  <text class="t ws" x="48" y="104">여기서 정해지면 아래로 내려가지 않는다</text>
+
+  <text class="t c" x="360" y="138" text-anchor="middle">정해지지 않을 때만 ↓</text>
+
+  <rect x="30" y="150" width="660" height="54" rx="8" fill="#eaf0f6"/>
+  <text class="t n" x="48" y="172">통칙 3 (가)</text>
+  <text class="t s" x="48" y="192">가장 구체적으로 표현한 호를 더 일반적인 호보다 앞세운다</text>
+
+  <rect x="30" y="214" width="660" height="54" rx="8" fill="#eaf0f6"/>
+  <text class="t n" x="48" y="236">통칙 3 (나)</text>
+  <text class="t s" x="48" y="256">혼합물·복합물·소매용 세트는 본질적 특성을 주는 재료나 구성요소로</text>
+
+  <rect x="30" y="278" width="660" height="54" rx="8" fill="#eaf0f6"/>
+  <text class="t n" x="48" y="300">통칙 3 (다)</text>
+  <text class="t s" x="48" y="320">그래도 못 가리면 똑같이 고려된 호 중 번호가 뒤인 호로</text>
+
+  <rect x="30" y="342" width="660" height="50" rx="8" fill="#f7e8dd"/>
+  <text class="t n" x="48" y="363" fill="#b4531a">통칙 4</text>
+  <text class="t s" x="48" y="382">위 규칙으로 안 되면 가장 비슷한 물품의 호로 분류한다</text>
+
+  <text class="t c" x="30" y="420">출처: 미국 관세율표(HTS) 해석 통칙 제1·3·4호 원문(2026년 개정 23판), 대법원 1998. 7. 24. 선고 96누18076 판결</text>
+  <text class="t c" x="30" y="436">기준: 2026년 11월 29일 현재 공개된 원문</text>
+</svg>
