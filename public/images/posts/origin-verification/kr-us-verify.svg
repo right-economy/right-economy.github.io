@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="한국은 서면조사를 먼저 하고 필요하면 현지조사를 추가하며, 미국은 정보요구나 질문서와 현장 방문으로 확인합니다. 응답 기한은 한국이 재정경제부령으로 정한 기간, 미국이 수령 확인일부터 30일입니다. 결과 통지는 한국이 조사 완료일부터 30일, 미국이 필요한 정보를 모두 받았다고 판단한 날부터 120일이며 예외적인 경우 210일입니다. 반복 위반에는 한국이 최근 5년간 2회 이상이면 적용제한자로 지정하고, 미국은 허위 주장의 행태가 드러나면 이후 동일 물품의 특혜를 보류합니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .hd { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .b  { font-size: 13.5px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #2a3542; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">같은 조사를 두 나라가 어떻게 굴리는지</text>
+
+  <rect x="24" y="52" width="190" height="38" fill="#8aa3b8"/>
+  <rect x="214" y="52" width="241" height="38" fill="#2f6fb5"/>
+  <rect x="455" y="52" width="241" height="38" fill="#b4531a"/>
+  <text class="t hd" x="40" y="77">보는 자리</text>
+  <text class="t hd" x="230" y="77">한국</text>
+  <text class="t hd" x="471" y="77">미국 · 미국멕시코캐나다협정</text>
+
+  <rect x="24" y="90" width="672" height="56" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="114">확인하는 방법</text>
+  <text class="t s" x="230" y="114">서면조사가 원칙이고</text>
+  <text class="t s" x="230" y="134">필요하면 현지조사를 추가</text>
+  <text class="t s" x="471" y="114">정보요구·질문서 또는</text>
+  <text class="t s" x="471" y="134">수출자·생산자 현장 방문</text>
+
+  <rect x="24" y="146" width="672" height="56" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="170">응답 기한</text>
+  <text class="t s" x="230" y="170">재정경제부령으로 정한 기간</text>
+  <text class="t s" x="230" y="190">서류 제출은 20일 이상</text>
+  <text class="t s" x="471" y="170">수령이 확인된 날부터 30일</text>
+  <text class="t s" x="471" y="190">방문 동의도 같은 30일</text>
+
+  <rect x="24" y="202" width="672" height="56" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="226">결과를 알리는 기한</text>
+  <text class="t s" x="230" y="226">조사 완료일부터 30일</text>
+  <text class="t s" x="230" y="246">협정에 따로 정하면 그에 따름</text>
+  <text class="t s" x="471" y="226">정보를 모두 받았다고 본 날부터</text>
+  <text class="t s" x="471" y="246">120일, 예외적인 경우 210일</text>
+
+  <rect x="24" y="258" width="672" height="56" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="282">반복 위반에 대한 조치</text>
+  <text class="t s" x="230" y="282">최근 5년간 2회 이상이면</text>
+  <text class="t s" x="230" y="302">적용제한자로 지정, 5년 범위</text>
+  <text class="t s" x="471" y="282">허위·근거 없는 주장의 행태가</text>
+  <text class="t s" x="471" y="302">드러나면 이후 동일 물품 보류</text>
+
+  <text class="t cap" x="24" y="344">무엇을 보여주는지: 원산지 확인 절차를 한국과 미국에서 나란히 본 것.</text>
+  <text class="t cap" x="24" y="364">기준: 한국은 2026년 1월 2일 시행 법률과 2026년 1월 6일 시행 시행규칙, 미국은 2026년 11월 1일 기준 연방규정집.</text>
+  <text class="t cap" x="24" y="384">출처: 같은 법 제16조·제17조·제37조, 같은 법 시행규칙 제25조, 19 CFR 182.72·182.73·182.75·182.76.</text>
+</svg>

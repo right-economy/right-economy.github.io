@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="원산지 조사는 서면조사로 하는 것이 원칙이고, 서면조사만으로 원산지증빙서류의 진위와 정확성을 확인하기 어려울 때 현지조사를 추가합니다. 현지조사는 시작 30일 전까지 통지하며 국내 거주자에게는 15일 전까지 할 수 있고, 조사를 마치면 완료한 날부터 30일 안에 결과를 통지하고 통지받은 날부터 30일 안에 이의를 제기할 수 있습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #e3edf7; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">원산지 조사가 지나가는 순서</text>
+
+  <rect x="24" y="58" width="196" height="92" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="86">1. 서면조사</text>
+  <text class="t wc" x="40" y="110">조사 이유와 내용, 제출서류와</text>
+  <text class="t wc" x="40" y="130">제출기한을 미리 통지합니다</text>
+
+  <path d="M228 104 L252 104" stroke="#8aa3b8" stroke-width="2"/>
+  <path d="M252 104 l-8 -5 l0 10 z" fill="#8aa3b8"/>
+
+  <rect x="262" y="58" width="196" height="92" rx="8" fill="#b4531a"/>
+  <text class="t w" x="278" y="86">2. 현지조사</text>
+  <text class="t wc" x="278" y="110">서면으로 진위와 정확성을</text>
+  <text class="t wc" x="278" y="130">확인하기 곤란할 때 추가합니다</text>
+
+  <path d="M466 104 L490 104" stroke="#8aa3b8" stroke-width="2"/>
+  <path d="M490 104 l-8 -5 l0 10 z" fill="#8aa3b8"/>
+
+  <rect x="500" y="58" width="196" height="92" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="516" y="86">3. 결과 통지</text>
+  <text class="t wc" x="516" y="110">조사를 완료한 날부터 30일</text>
+  <text class="t wc" x="516" y="130">안에 서면으로 알립니다</text>
+
+  <rect x="24" y="168" width="672" height="34" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="190">현지조사 통지는 시작 30일 전까지, 국내에 거주하는 수입자·수출자·생산자에게는 15일 전까지 할 수 있습니다.</text>
+  <rect x="24" y="208" width="672" height="34" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="230">체약상대국에 거주하는 수출자·생산자는 먼저 수입자를 조사한 뒤에만 조사 대상이 됩니다.</text>
+  <rect x="24" y="248" width="672" height="34" rx="6" fill="#f7e8dd"/>
+  <text class="t s" x="40" y="270">결과에 이의가 있으면 통지받은 날부터 30일 안에 관세청장이나 세관장에게 제기합니다.</text>
+
+  <text class="t cap" x="24" y="320">무엇을 보여주는지: 수입물품 원산지 조사의 단계와 각 단계에 붙은 기간.</text>
+  <text class="t cap" x="24" y="340">기준: 2026년 1월 2일 시행 법률과 2026년 1월 6일 시행 시행규칙.</text>
+  <text class="t cap" x="24" y="360">출처: 자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 제17조, 같은 법 시행령 제11조,</text>
+  <text class="t cap" x="24" y="378">같은 법 시행규칙 제22조·제23조·제25조.</text>
+</svg>
