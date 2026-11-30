@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="세관장은 원산지 조사 기간 동안 같은 수출자나 생산자에게서 추가로 들어오는 동종동질 물품의 협정관세 적용을 보류할 수 있습니다. 보류 기간은 수입자에게 서면조사를 통지한 날부터 조사 결과를 통지한 날까지이며, 그동안 수입자는 관세법의 일반 세율로 신고합니다. 추가로 납부할 세액에 상당하는 담보를 제공하면 보류가 해제되고, 조사 결과 원산지결정기준을 충족한 것으로 확인되면 세액을 경정해 차액을 환급합니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #e3edf7; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="420" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">조사하는 동안 협정관세는 어떻게 되는지</text>
+
+  <rect x="24" y="56" width="672" height="78" rx="8" fill="#b4531a"/>
+  <text class="t w" x="42" y="84">보류 기간</text>
+  <text class="t wc" x="42" y="108">수입자에게 서면조사를 통지한 날부터 조사 결과를 통지한 날까지</text>
+  <text class="t wc" x="42" y="128">대상은 같은 수출자 또는 생산자에게서 수입하는 동종동질 물품으로 한정됩니다</text>
+
+  <text class="t b" x="24" y="166">보류를 거는 세 가지 사유</text>
+  <rect x="24" y="178" width="672" height="30" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="198">증빙서류 작성이나 협정관세 신청에 불성실 혐의가 있다고 세관장이 인정하는 경우</text>
+  <rect x="24" y="212" width="672" height="30" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="232">속임수나 부정한 방법으로 증빙서류를 작성·발급받았거나 탈세 혐의 자료·제보가 있는 경우</text>
+  <rect x="24" y="246" width="672" height="30" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="266">세관장이 수집한 증거로 보아 원산지결정기준을 충족하지 못한 것으로 인정하는 경우</text>
+
+  <rect x="24" y="292" width="330" height="72" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="42" y="318">보류 중에 내는 세금</text>
+  <text class="t wc" x="42" y="342">관세법 제50조의 세율로 신고합니다</text>
+
+  <rect x="366" y="292" width="330" height="72" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="384" y="318">풀 수 있는 길</text>
+  <text class="t wc" x="384" y="342">추가 납부분에 상당하는 담보 제공</text>
+
+  <text class="t cap" x="24" y="390">무엇을 보여주는지: 원산지 조사 중 협정관세 적용 보류의 기간·사유와 그 사이의 납세 방법.</text>
+  <text class="t cap" x="24" y="408">기준: 2026년 1월 2일 시행 법률. 출처: 같은 법 제21조, 같은 법 시행령 제17조·제18조, 같은 법 시행규칙 제26조.</text>
+</svg>
