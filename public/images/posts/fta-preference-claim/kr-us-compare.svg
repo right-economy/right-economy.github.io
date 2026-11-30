@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 420" width="720" height="420" role="img" aria-label="한국은 협정관세 적용신청서를 세관장에게 내고 미국은 신고요약서의 세번 앞에 S 또는 S 플러스를 붙여 신청합니다. 뒤늦은 신청 기한은 한국이 수입신고 수리일부터 1년, 미국이 수입일부터 1년이고, 서류 보관 기간은 양쪽 모두 5년입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .hd { font-size: 14px; font-weight: 700; fill: #ffffff; }
+    .b  { font-size: 13.5px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #2a3542; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="420" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">같은 혜택을 받는 절차가 두 나라에서 어떻게 다른지</text>
+
+  <rect x="24" y="52" width="200" height="38" fill="#8aa3b8"/>
+  <rect x="224" y="52" width="236" height="38" fill="#2f6fb5"/>
+  <rect x="460" y="52" width="236" height="38" fill="#b4531a"/>
+  <text class="t hd" x="40" y="77">보는 자리</text>
+  <text class="t hd" x="240" y="77">한국</text>
+  <text class="t hd" x="476" y="77">미국 · 미국멕시코캐나다협정</text>
+
+  <rect x="24" y="90" width="672" height="56" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="114">신청하는 방법</text>
+  <text class="t s" x="240" y="114">협정관세 적용신청서를</text>
+  <text class="t s" x="240" y="134">세관장에게 제출</text>
+  <text class="t s" x="476" y="114">신고요약서의 세번 앞에</text>
+  <text class="t s" x="476" y="134">S 또는 S+ 를 붙임</text>
+
+  <rect x="24" y="146" width="672" height="40" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="172">뒤늦은 신청 기한</text>
+  <text class="t s" x="240" y="172">수입신고 수리일부터 1년</text>
+  <text class="t s" x="476" y="172">수입일부터 1년</text>
+
+  <rect x="24" y="186" width="672" height="40" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="212">증명서를 가지고 있어야 할 때</text>
+  <text class="t s" x="240" y="212">적용을 신청하는 때</text>
+  <text class="t s" x="476" y="212">신청을 하는 때</text>
+
+  <rect x="24" y="226" width="672" height="56" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="250">증명서 제출을 빼주는 자리</text>
+  <text class="t s" x="240" y="250">대통령령으로 정한 물품은</text>
+  <text class="t s" x="240" y="270">탈루 우려가 없으면 요구 불가</text>
+  <text class="t s" x="476" y="250">비상업 수입, 또는 원산지물품</text>
+  <text class="t s" x="476" y="270">가액 2,500달러 이하 상업 수입</text>
+
+  <rect x="24" y="282" width="672" height="40" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="308">서류 보관 기간</text>
+  <text class="t s" x="240" y="308">5년 · 중국은 3년</text>
+  <text class="t s" x="476" y="308">수입일부터 최소 5년</text>
+
+  <text class="t cap" x="24" y="356">무엇을 보여주는지: 협정 혜택을 신청하고 증명하는 절차를 한국과 미국에서 나란히 본 것.</text>
+  <text class="t cap" x="24" y="376">기준: 한국은 2026년 1월 2일 시행 법률, 미국은 2026년 11월 1일 기준 연방규정집.</text>
+  <text class="t cap" x="24" y="396">출처: 같은 법 제8조·제9조·제15조, 같은 법 시행령 제10조, 19 CFR 182.11·182.12·182.14·182.15·182.31.</text>
+</svg>

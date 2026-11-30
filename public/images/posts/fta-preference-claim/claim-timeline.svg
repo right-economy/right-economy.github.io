@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="협정관세 적용신청은 수입신고 수리 전까지 하는 것이 원칙이고, 놓쳤으면 수입신고 수리일부터 1년 이내에 사후적용을 신청할 수 있습니다. 품목분류가 바뀐 경우에는 그 사유가 생긴 날부터 45일이 따로 주어집니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14.5px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #e3edf7; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">협정관세를 신청할 수 있는 시점</text>
+
+  <line x1="60" y1="120" x2="660" y2="120" stroke="#8aa3b8" stroke-width="2"/>
+  <circle cx="150" cy="120" r="6" fill="#2f6fb5"/>
+  <circle cx="330" cy="120" r="6" fill="#2f6fb5"/>
+  <circle cx="620" cy="120" r="6" fill="#b4531a"/>
+  <text class="t s" x="150" y="104" text-anchor="middle">수입신고</text>
+  <text class="t s" x="330" y="104" text-anchor="middle">신고 수리</text>
+  <text class="t s" x="620" y="104" text-anchor="middle">수리일 + 1년</text>
+
+  <rect x="60" y="150" width="270" height="86" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="78" y="180">원칙 · 수리 전까지</text>
+  <text class="t wc" x="78" y="203">협정관세 적용신청서를 세관장에게 제출</text>
+  <text class="t wc" x="78" y="223">그때 원산지증빙서류를 갖추고 있어야 함</text>
+
+  <rect x="350" y="150" width="310" height="86" rx="8" fill="#b4531a"/>
+  <text class="t w" x="368" y="180">놓쳤을 때 · 수리일부터 1년 이내</text>
+  <text class="t wc" x="368" y="203">신청서 + 원산지증빙서류 + 경정청구서</text>
+  <text class="t wc" x="368" y="223">경정청구를 받은 날부터 2개월 안에 통지</text>
+
+  <rect x="60" y="256" width="600" height="68" rx="8" fill="#f7e8dd"/>
+  <text class="t b" x="78" y="282">품목분류가 바뀐 경우에는 45일이 따로 주어집니다</text>
+  <text class="t s" x="78" y="305">수정신고를 한 날 또는 납부고지를 받은 날부터 셉니다.</text>
+
+  <text class="t cap" x="24" y="356">무엇을 보여주는지: 수입자가 협정관세를 신청할 수 있는 세 갈래 기한.</text>
+  <text class="t cap" x="24" y="376">기준: 2026년 1월 2일 시행 법률. 출처: 자유무역협정의 이행을 위한 관세법의 특례에 관한 법률 제8조·제9조, 같은 법 시행령 제4조·제5조.</text>
+</svg>
