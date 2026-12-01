@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="개별환급은 신청자가 소요량계산서를 작성해 원재료별로 환급금을 산출하는 방식으로 누구나 쓸 수 있습니다. 간이정액환급은 관세청장이 품목번호별로 고시한 간이정액환급률표의 금액을 그대로 환급하는 방식으로, 직전 2년 매년도와 그해 누적 환급실적이 각각 8억원 이하인 중소기업자가 생산한 수출물품에 적용됩니다. 간이정액환급은 소요량계산서와 원재료 납부세액 확인 서류를 붙이지 않습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #ffffff; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="380" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">돌려받을 금액을 정하는 두 방식</text>
+
+  <rect x="24" y="52" width="160" height="40" fill="#ffffff"/>
+  <rect x="190" y="52" width="250" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="206" y="77">개별환급</text>
+  <rect x="446" y="52" width="250" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="462" y="77">간이정액환급</text>
+
+  <rect x="24" y="100" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="133">금액 근거</text>
+  <text class="t s" x="206" y="124">소요량계산서로 원재료별</text>
+  <text class="t s" x="206" y="143">납부세액을 산출</text>
+  <text class="t s" x="462" y="124">품목번호별로 고시된</text>
+  <text class="t s" x="462" y="143">간이정액환급률표 금액</text>
+
+  <rect x="24" y="162" width="672" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="195">쓸 수 있는 곳</text>
+  <text class="t s" x="206" y="186">환급신청자 누구나</text>
+  <text class="t s" x="206" y="205">(표준 소요량 선택 가능)</text>
+  <text class="t s" x="462" y="186">중소기업자, 직전 2년 매년도와</text>
+  <text class="t s" x="462" y="205">올해 누적 환급실적 각 8억원 이하</text>
+
+  <rect x="24" y="224" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="257">붙이는 서류</text>
+  <text class="t s" x="206" y="248">소요량계산서, 원재료</text>
+  <text class="t s" x="206" y="267">납부세액 확인 서류 포함</text>
+  <text class="t s" x="462" y="248">두 서류 생략, 수출신고서</text>
+  <text class="t s" x="462" y="267">간략 기재로 갈음 가능</text>
+
+  <rect x="24" y="286" width="672" height="40" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="311">수출자와 생산자가 다르면 간이정액환급은 생산자가 직접 신청할 때만 적용됩니다</text>
+
+  <text class="t cap" x="24" y="352">무엇을 보여주는지: 개별환급과 간이정액환급의 계산 근거·대상·서류 비교.</text>
+  <text class="t cap" x="24" y="370">출처: 관세환급특례법 제10조·제13조, 시행령 제16조·제18조, 시행규칙 제12조(2026년 시행본).</text>
+</svg>

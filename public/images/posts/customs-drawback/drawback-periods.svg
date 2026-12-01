@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 400" width="720" height="400" role="img" aria-label="원재료는 수출이행기간 기준일부터 거슬러 2년 안에 수입된 것이어야 환급 대상이 됩니다. 기준일은 수출신고 수리일 또는 판매·공사·공급 완료일이 속한 달의 말일입니다. 환급 신청은 수출등에 제공된 날부터 5년 안에 합니다. 플랜트수출이 불가피하게 늦어진 경우 소급 기간은 3년이고, 내국신용장 거래 기간은 일정 조건에서 2년에 넣지 않습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #ffffff; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="400" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">환급에 걸리는 두 개의 기간</text>
+
+  <rect x="24" y="60" width="200" height="70" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="88">원재료 수입</text>
+  <text class="t wc" x="40" y="112">수입신고 수리일 기준</text>
+
+  <rect x="260" y="60" width="200" height="70" rx="8" fill="#2f6fb5"/>
+  <text class="t w" x="276" y="88">수출등에 제공</text>
+  <text class="t wc" x="276" y="112">기준일은 그달의 말일</text>
+
+  <rect x="496" y="60" width="200" height="70" rx="8" fill="#b4531a"/>
+  <text class="t w" x="512" y="88">환급 신청</text>
+  <text class="t wc" x="512" y="112">지정 세관에 신청</text>
+
+  <rect x="24" y="148" width="436" height="40" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="173">기준일부터 거슬러 2년 안에 수입된 원재료</text>
+  <rect x="260" y="200" width="436" height="40" rx="6" fill="#fbeee5"/>
+  <text class="t b" x="276" y="225">수출등에 제공된 날부터 5년 안에 신청</text>
+
+  <text class="t b" x="24" y="272">예외</text>
+  <rect x="24" y="282" width="672" height="30" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="302">플랜트수출이 전쟁·천재지변 등으로 불가피하게 늦어졌다고 관세청장이 인정하면 소급 3년</text>
+  <rect x="24" y="316" width="672" height="30" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="336">내국신용장 거래가 직전 거래로부터 1년 안에 이어졌으면 수입일부터 마지막 거래일까지는 빼고 셈</text>
+
+  <text class="t cap" x="24" y="372">무엇을 보여주는지: 환급 대상 원재료의 수입 시점 제한과 환급 신청 기한.</text>
+  <text class="t cap" x="24" y="390">기준: 2026년 1월 2일 시행 법률, 7월 1일 시행 시행령. 출처: 법 제9조·제14조, 시행령 제9조·제9조의2·제10조.</text>
+</svg>
