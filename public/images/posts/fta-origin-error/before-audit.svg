@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="수입자가 오류를 통보받고 원산지 조사 통지를 받기 전에 세액보정을 신청하면 보정이자를, 수정신고를 하면 가산세를 징수하지 않습니다. 수입자에게 귀책사유가 없는 경우로 한정됩니다. 조사 통지를 받은 뒤에는 이 면제가 적용되지 않습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 14px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">원산지 조사 통지를 기준으로 갈리는 부담</text>
+
+  <line x1="360" y1="56" x2="360" y2="236" stroke="#1b2733" stroke-width="2" stroke-dasharray="6 4"/>
+  <text class="t b" x="372" y="70">원산지 조사 통지</text>
+
+  <rect x="24" y="88" width="320" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="113">통지 전에 고침</text>
+  <text class="t s" x="24" y="152">세액보정 신청: 보정이자 징수 안 함</text>
+  <text class="t s" x="24" y="174">수정신고: 가산세 징수 안 함</text>
+  <text class="t s" x="24" y="196">수입자에게 귀책사유가 없는 경우로 한정</text>
+
+  <rect x="376" y="88" width="320" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="392" y="113">통지 뒤에 고침</text>
+  <text class="t s" x="376" y="152">이 면제 사유에 해당하지 않음</text>
+  <text class="t s" x="376" y="174">기본 가산세는 부족세액의 10%</text>
+  <text class="t s" x="376" y="196">위조·변조 등 부정행위는 60%</text>
+
+  <text class="t s" x="24" y="264">기준: FTA관세법 2026.1.2. 시행, 같은 법 시행령 2026.5.1. 시행</text>
+  <text class="t s" x="24" y="284">출처: 법 제35조의2, 제36조, 시행령 제46조의2, 제47조</text>
+</svg>

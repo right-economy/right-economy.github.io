@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-label="수출자나 생산자는 원산지에 관한 오류를 안 날부터 30일 안에 세관장과 체약상대국 수입자에게 각각 수정 통보합니다. 수입자는 오류를 통보받은 날부터 30일 안이면서 서면조사 통지를 받기 전날까지 세액정정, 세액보정 신청 또는 수정신고를 합니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 14px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">오류를 알게 된 뒤 각자의 30일</text>
+
+  <text class="t b" x="24" y="76">수출자·생산자</text>
+  <rect x="24" y="88" width="160" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="113">오류를 안 날</text>
+  <line x1="184" y1="108" x2="456" y2="108" stroke="#2f6fb5" stroke-width="3"/>
+  <text class="t s" x="262" y="100">30일 안</text>
+  <rect x="456" y="88" width="240" height="40" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="472" y="113">세관장과 수입자에게 통보</text>
+  <text class="t s" x="24" y="152">통보서에는 원산지증명서 발급번호, 품명·수량, 오류내용과 정정사항 등을 적습니다.</text>
+
+  <text class="t b" x="24" y="196">수입자</text>
+  <rect x="24" y="208" width="160" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="40" y="233">오류를 통보받은 날</text>
+  <line x1="184" y1="228" x2="456" y2="228" stroke="#b4531a" stroke-width="3"/>
+  <text class="t s" x="200" y="220">30일 안, 서면조사 통지 전날까지</text>
+  <rect x="456" y="208" width="240" height="40" rx="6" fill="#f7efe9"/>
+  <text class="t b" x="472" y="233">세액정정·보정 또는 수정신고</text>
+  <text class="t s" x="24" y="272">세액이 모자라게 된 경우의 기한입니다. 많았다면 정정 신청이나 경정청구를 합니다.</text>
+  <text class="t s" x="24" y="308">기준: 법 2026.1.2. 시행, 시행규칙 2026.5.1. 시행 · 출처: FTA관세법 제14조, 시행규칙 제19조·제20조</text>
+</svg>
