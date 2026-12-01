@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="수출물품을 생산한 경우 소요량을 객관적으로 계산할 수 있는 원재료 가운데 수출물품에 물리적·화학적으로 결합되는 물품, 생산 공정에 투입돼 소모되는 물품, 포장용품이 환급 대상입니다. 생산용 기계·기구의 작동과 유지에 쓰는 물품처럼 간접적으로 소모되는 물품은 빠집니다. 수입한 상태 그대로 수출하면 그 물품 자체가 대상입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+    .wc { font-size: 12.5px; fill: #ffffff; }
+    .cap{ font-size: 12px; fill: #5b6b7a; }
+  </style>
+  <rect x="0" y="0" width="720" height="340" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">환급 대상 원재료가 되는 것과 빠지는 것</text>
+
+  <rect x="24" y="54" width="330" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="79">대상이 되는 것</text>
+  <rect x="24" y="100" width="330" height="34" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="122">수출물품에 물리적·화학적으로 결합되는 물품</text>
+  <rect x="24" y="138" width="330" height="34" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="160">생산 공정에 투입돼 소모되는 물품</text>
+  <rect x="24" y="176" width="330" height="34" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="198">수출물품의 포장용품</text>
+  <rect x="24" y="214" width="330" height="34" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="236">수입한 상태 그대로 수출한 물품</text>
+
+  <rect x="366" y="54" width="330" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="382" y="79">빠지는 것</text>
+  <rect x="366" y="100" width="330" height="72" rx="6" fill="#fbeee5"/>
+  <text class="t s" x="382" y="126">생산용 기계·기구의 작동과 유지에 쓰는</text>
+  <text class="t s" x="382" y="146">물품처럼 간접적으로 투입돼 소모되는 것</text>
+  <rect x="366" y="176" width="330" height="72" rx="6" fill="#fbeee5"/>
+  <text class="t s" x="382" y="202">소요량을 객관적으로 계산할 수 없는 것</text>
+  <text class="t s" x="382" y="222">(생산한 수출물품의 경우)</text>
+
+  <text class="t s" x="24" y="278">국산과 수입 원재료를 구분 없이 섞어 쓰면 수출용원재료가 사용된 것으로 봅니다.</text>
+
+  <text class="t cap" x="24" y="312">무엇을 보여주는지: 관세환급특례법상 환급 대상 원재료의 범위.</text>
+  <text class="t cap" x="24" y="330">기준: 2026년 1월 2일 시행 법률. 출처: 관세환급특례법 제2조·제3조.</text>
+</svg>
