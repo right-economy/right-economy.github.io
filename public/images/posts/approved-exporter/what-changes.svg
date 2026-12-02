@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="기관발급 원산지증명서를 신청할 때 일반 수출자는 수출신고필증, 송품장, 원산지소명서 등을 첨부해야 하지만 원산지인증수출자는 첨부서류 제출을 생략할 수 있습니다. 증명서발급기관의 현지확인도 인증수출자는 생략할 수 있습니다. 유럽연합 등 일부 협정에서는 인증수출자만 금액 제한 없이 자율 증명을 할 수 있습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="320" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">인증을 받으면 달라지는 자리</text>
+  <rect x="190" y="52" width="250" height="40" rx="6" fill="#5b6b7a"/>
+  <text class="t w" x="206" y="77">일반 수출자</text>
+  <rect x="446" y="52" width="250" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="462" y="77">원산지인증수출자</text>
+
+  <rect x="24" y="100" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="133">첨부서류</text>
+  <text class="t s" x="206" y="124">수출신고필증 사본, 송품장,</text>
+  <text class="t s" x="206" y="143">원산지소명서 등</text>
+  <text class="t s" x="462" y="133">제출 생략 가능</text>
+
+  <rect x="24" y="162" width="672" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="195">현지확인</text>
+  <text class="t s" x="206" y="186">요건에 해당하면 방문 확인,</text>
+  <text class="t s" x="206" y="205">이때 발급은 10일 안</text>
+  <text class="t s" x="462" y="195">생략 가능</text>
+
+  <rect x="24" y="224" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="257">EU와의 협정</text>
+  <text class="t s" x="206" y="248">총가격 6천유로 이하</text>
+  <text class="t s" x="206" y="267">물품만 자율 증명</text>
+  <text class="t s" x="462" y="248">금액 제한 없이</text>
+  <text class="t s" x="462" y="267">자율 증명</text>
+  <text class="t s" x="24" y="304">기준: 시행규칙 2026.5.1. 시행 · 출처: FTA관세법 제12조, 시행규칙 제7조제2항제3호, 제10조</text>
+</svg>

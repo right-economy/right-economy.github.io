@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="업체별 원산지인증수출자는 품목번호 6단위로 원산지 충족을 증명할 전산시스템이나 능력이 있고, 최근 2년간 조사 거부, 서류 보관의무 위반, 부정 발급이 없으며, 작성대장과 원산지관리전담자를 갖춘 수출자나 생산자입니다. 품목별 원산지인증수출자는 그 밖의 자로서 해당 물품이 원산지결정기준을 충족하고 작성대장과 전담자를 갖춘 경우이며, 인증서는 품목번호 4단위로 교부됩니다. 유효기간은 둘 다 5년입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="380" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">인증은 두 종류입니다</text>
+  <rect x="190" y="52" width="250" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="206" y="77">업체별</text>
+  <rect x="446" y="52" width="250" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="462" y="77">품목별</text>
+
+  <rect x="24" y="100" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="133">증명 대상</text>
+  <text class="t s" x="206" y="124">원산지 충족을 증명할</text>
+  <text class="t s" x="206" y="143">전산시스템이나 능력 (6단위)</text>
+  <text class="t s" x="462" y="124">해당 물품이 원산지결정기준</text>
+  <text class="t s" x="462" y="143">충족 (6단위)</text>
+
+  <rect x="24" y="162" width="672" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="195">최근 2년 이력</text>
+  <text class="t s" x="206" y="186">조사 거부, 보관의무 위반,</text>
+  <text class="t s" x="206" y="205">부정 발급이 없을 것</text>
+  <text class="t s" x="462" y="186">요건에는 없음, 이력이 있으면</text>
+  <text class="t s" x="462" y="205">유효기간을 달리할 수 있음</text>
+
+  <rect x="24" y="224" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="257">공통 요건</text>
+  <text class="t s" x="206" y="257">작성대장 비치, 원산지관리전담자</text>
+  <text class="t s" x="462" y="257">작성대장 비치, 원산지관리전담자</text>
+
+  <rect x="24" y="286" width="672" height="40" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="311">유효기간</text>
+  <text class="t s" x="206" y="311">5년, 연장하면 5년씩</text>
+  <text class="t s" x="462" y="311">5년, 인증서는 4단위로 교부</text>
+  <text class="t s" x="24" y="356">기준: 시행령 2026.5.1. 시행, 시행규칙 2026.5.1. 시행 · 출처: 시행령 제7조, 시행규칙 제17조·제18조</text>
+</svg>
