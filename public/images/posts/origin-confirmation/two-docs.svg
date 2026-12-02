@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 384" width="720" height="384" role="img" aria-label="원산지확인서는 재료나 최종물품의 원산지를 확인해 적은 서류로 별지 제5호서식을 쓰고, 국내제조확인서는 국내에서 제조한 사실을 확인해 적은 서류로 별지 제6호서식을 씁니다. 국내제조확인서는 관세청장이 고시한 원산지간이확인물품에 쓰입니다. 같은 상대에게 계속 공급하면 둘 다 물품공급일부터 12개월을 넘지 않는 범위에서 포괄확인서로 반복해 쓸 수 있습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="384" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">공급자가 건네는 확인서 두 가지</text>
+  <rect x="190" y="52" width="250" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="206" y="77">원산지확인서</text>
+  <rect x="446" y="52" width="250" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="462" y="77">국내제조확인서</text>
+
+  <rect x="24" y="100" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="133">적는 내용</text>
+  <text class="t s" x="206" y="124">재료나 최종물품의</text>
+  <text class="t s" x="206" y="143">원산지를 확인한 결과</text>
+  <text class="t s" x="462" y="124">재료나 최종물품을</text>
+  <text class="t s" x="462" y="143">국내에서 제조한 사실</text>
+
+  <rect x="24" y="162" width="672" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="195">주로 쓰는 물품</text>
+  <text class="t s" x="206" y="186">원산지결정기준으로</text>
+  <text class="t s" x="206" y="205">판정해야 하는 물품</text>
+  <text class="t s" x="462" y="186">관세청장이 고시한</text>
+  <text class="t s" x="462" y="205">원산지간이확인물품</text>
+
+  <rect x="24" y="224" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="257">계속 공급할 때</text>
+  <text class="t s" x="206" y="248">원산지포괄확인서</text>
+  <text class="t s" x="206" y="267">물품공급일부터 12개월 이내</text>
+  <text class="t s" x="462" y="248">국내제조포괄확인서</text>
+  <text class="t s" x="462" y="267">물품공급일부터 12개월 이내</text>
+
+  <rect x="24" y="286" width="672" height="40" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="311">서식</text>
+  <text class="t s" x="206" y="311">별지 제5호서식</text>
+  <text class="t s" x="462" y="311">별지 제6호서식</text>
+
+  <text class="t s" x="24" y="360">출처: FTA관세법 시행규칙 제10조제1항제4호, 제12조, 제13조 (2026년 5월 1일 시행)</text>
+</svg>

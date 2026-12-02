@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-label="수출자와 생산자는 공급자에게서 받은 원산지 확인 서류를 원산지증명서 작성일이나 발급일부터 5년, 중국과의 협정은 3년 동안 보관합니다. 재료를 공급하거나 생산한 사람도 세관의 서류 제출 요구 대상이며, 요구받은 날부터 30일 안에 내야 하고 한 차례 30일까지 연장할 수 있습니다. 페루와 뉴질랜드 협정에 따른 요구는 90일입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">받은 뒤에 남는 의무</text>
+  <rect x="190" y="52" width="506" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="206" y="77">기간</text>
+
+  <rect x="24" y="100" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="133">수출자 보관</text>
+  <text class="t s" x="206" y="124">원산지증명서 작성일 또는 발급일부터 5년</text>
+  <text class="t s" x="206" y="143">중국과의 협정은 3년</text>
+
+  <rect x="24" y="162" width="672" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="195">생산자 보관</text>
+  <text class="t s" x="206" y="186">원산지증명서 작성일 또는 발급일부터 5년</text>
+  <text class="t s" x="206" y="205">중국과의 협정은 3년</text>
+
+  <rect x="24" y="224" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="257">재료 공급자 제출</text>
+  <text class="t s" x="206" y="248">세관 요구일부터 30일, 한 차례 30일 이내 연장</text>
+  <text class="t s" x="206" y="267">페루, 뉴질랜드 협정에 따른 요구는 90일</text>
+
+  <text class="t s" x="24" y="310">출처: FTA관세법 제15조, 제16조, 시행령 제10조, 시행규칙 제21조</text>
+</svg>
