@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" width="720" height="260" role="img" aria-label="인증 신청을 받은 세관장은 요건을 충족하면 30일 안에 인증서를 교부합니다. 서류가 미비하면 5일 이상 10일 이내의 보정을 요구할 수 있고 그 기간은 30일에 들어가지 않습니다. 유효기간은 인증일부터 5년이고, 연장은 만료 1년 전부터 만료 30일 전까지 신청합니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="260" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">신청에서 연장까지</text>
+  <line x1="40" y1="110" x2="690" y2="110" stroke="#2a3542" stroke-width="2"/>
+  <circle cx="60" cy="110" r="7" fill="#2f6fb5"/>
+  <text class="t b" x="40" y="86">신청</text>
+  <circle cx="200" cy="110" r="7" fill="#2f6fb5"/>
+  <text class="t b" x="168" y="86">인증서 교부</text>
+  <text class="t s" x="84" y="140">30일 안</text>
+  <text class="t s" x="84" y="160">(보정기간 제외)</text>
+  <rect x="470" y="100" width="190" height="20" rx="4" fill="#b4531a"/>
+  <text class="t b" x="470" y="86">연장 신청 기간</text>
+  <circle cx="680" cy="110" r="7" fill="#1b2733"/>
+  <text class="t b" x="640" y="150">만료</text>
+  <text class="t s" x="300" y="140">유효기간 5년</text>
+  <text class="t s" x="420" y="176">만료 1년 전부터 만료 30일 전까지</text>
+  <text class="t s" x="24" y="212">인증사항이 바뀌면 지체 없이 변경신고, 합병·분할 등으로 동일성이 끊기면 새로 인증</text>
+  <text class="t s" x="24" y="240">기준: 시행규칙 2026.5.1. 시행 · 출처: 시행규칙 제17조제3항·제4항·제5항·제7항·제8항</text>
+</svg>
