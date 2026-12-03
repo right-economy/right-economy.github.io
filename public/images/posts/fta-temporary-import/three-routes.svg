@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 350" width="720" height="350" role="img" aria-label="FTA관세법 제30조로 원산지와 관계없이 관세를 면제할 수 있는 물품은 세 갈래입니다. 다시 수출할 목적으로 일시 수입하는 전문장비, 전시 시연 물품, 운동경기용 물품, 상용견품, 시연용 기록매체, 수리 개조용 물품이 첫째이고, 수리나 개조를 위해 상대국에 수출했다가 다시 들여오는 물품이 둘째이며, 견품화 처리되었거나 일정 금액 이하인 상용견품과 무료 인쇄광고물 등이 셋째입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="350" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">원산지와 관계없이 면제되는 세 갈래</text>
+
+  <rect x="24" y="52" width="672" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="77">1. 다시 내보낼 물품을 잠시 들여올 때</text>
+  <rect x="24" y="96" width="672" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="120">전문장비, 전시 시연 물품, 운동경기용 물품, 상용견품,</text>
+  <text class="t s" x="40" y="140">시연용 영상 음향 매체, 수리 개조를 위한 물품</text>
+
+  <rect x="24" y="162" width="672" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="187">2. 고치러 내보냈다가 다시 들여올 때</text>
+  <rect x="24" y="206" width="672" height="36" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="229">새 물품을 만들거나 미완성품을 완성하는 작업은 제외</text>
+
+  <rect x="24" y="252" width="672" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="40" y="277">3. 상용견품과 광고물</text>
+  <rect x="24" y="296" width="672" height="28" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="315">견품화 처리나 일정 금액 이하인 견품, 무료 인쇄광고물 등</text>
+
+  <text class="t s" x="24" y="342">출처: FTA관세법 제30조제1항, 시행규칙 제30조 (2026년 5월 1일 시행)</text>
+</svg>
