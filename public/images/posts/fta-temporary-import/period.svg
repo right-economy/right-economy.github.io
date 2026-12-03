@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="일시수입 면제 물품은 수입신고 수리일부터 1년 범위에서 세관장이 인정한 기간 안에 다시 수출해야 하고, 부득이한 사유가 있으면 1년 범위에서 연장할 수 있습니다. 법률상 상한은 2년입니다. 기간 안에 수출하지 않거나 용도 외로 쓰거나 양도하면 면제된 관세를 즉시 징수합니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">다시 내보내야 하는 기한</text>
+
+  <rect x="24" y="60" width="16" height="16" rx="8" fill="#2f6fb5"/>
+  <text class="t b" x="24" y="104">수입신고 수리</text>
+  <rect x="40" y="64" width="300" height="8" fill="#2f6fb5"/>
+  <rect x="340" y="64" width="300" height="8" fill="#b4531a"/>
+  <rect x="632" y="60" width="16" height="16" rx="8" fill="#b4531a"/>
+  <text class="t s" x="120" y="54">세관장이 인정한 기간</text>
+  <text class="t s" x="160" y="104">1년 범위</text>
+  <text class="t s" x="420" y="54">부득이하면 연장</text>
+  <text class="t s" x="440" y="104">1년 범위</text>
+  <text class="t b" x="580" y="104">상한 2년</text>
+
+  <rect x="24" y="130" width="672" height="64" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="156">기간 안에 수출하지 않으면</text>
+  <text class="t s" x="40" y="178">면제된 관세를 즉시 징수, 재해 멸실이나 승인 폐기는 예외</text>
+
+  <rect x="24" y="202" width="672" height="64" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="228">다른 용도로 쓰거나 넘기면</text>
+  <text class="t s" x="40" y="250">관세 즉시 징수, 2천만원 이하 벌금 또는 500만원 이하 과태료</text>
+
+  <text class="t s" x="24" y="288">출처: FTA관세법 제30조, 제44조, 제46조, 시행령 제36조, 관세법 제97조</text>
+</svg>
