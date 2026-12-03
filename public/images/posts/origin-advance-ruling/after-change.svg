@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="사전심사서 내용이 바뀌면 원칙적으로 변경일 후에 수입신고되는 물품부터 바뀐 내용을 적용합니다. 자료제출 누락이나 거짓자료처럼 신청인에게 책임이 있으면 변경일 전에 수입신고된 물품에도 소급합니다. 선의의 수입자가 손해를 입증하면 변경일부터 칠레 90일, 싱가포르 60일, 캐나다 90일 범위에서 변경 전 내용을 적용할 수 있고, 유예신청은 통지받은 날부터 15일 안에 하며 관세청장은 7일 안에 심사해 알립니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="340" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">사전심사서가 바뀐 뒤 어디까지 적용되나</text>
+
+  <rect x="24" y="52" width="672" height="64" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="78">원칙</text>
+  <text class="t s" x="206" y="78">변경일 후에 수입신고되는 물품부터</text>
+  <text class="t s" x="206" y="98">바뀐 내용을 적용</text>
+
+  <rect x="24" y="124" width="672" height="64" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="150">신청인 책임</text>
+  <text class="t s" x="206" y="150">자료제출 누락이나 거짓자료 때문이면</text>
+  <text class="t s" x="206" y="170">변경일 전 수입신고분까지 소급</text>
+
+  <rect x="24" y="196" width="672" height="84" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="222">선의의 수입자</text>
+  <text class="t s" x="206" y="222">손해를 입증하면 변경 전 내용을 유지</text>
+  <text class="t s" x="206" y="242">칠레 90일, 싱가포르 60일, 캐나다 90일 이내</text>
+  <text class="t s" x="206" y="262">통지받은 날부터 15일 안에 신청, 7일 안에 결과</text>
+
+  <text class="t s" x="24" y="316">출처: FTA관세법 제32조, 시행령 제40조, 시행규칙 제33조 (2026년 5월 1일 시행)</text>
+</svg>
