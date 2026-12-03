@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="원산지 사전심사로 물어볼 수 있는 사항은 물품과 재료의 원산지, 물품과 재료의 품목분류와 가격 또는 원가결정, 부가가치 산정, 관세 환급과 감면, 원산지 표시, 수량별 차등협정관세 적용, 협정에서 사전심사 대상으로 정한 실행 관세율 등, 그 밖에 재정경제부령으로 정하는 사항입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="360" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">사전심사로 물어볼 수 있는 것</text>
+
+  <rect x="24" y="52" width="330" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="76">1. 원산지</text>
+  <text class="t s" x="40" y="96">물품과 생산에 쓴 재료의 원산지</text>
+  <rect x="366" y="52" width="330" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="382" y="76">2. 품목분류, 가격, 원가</text>
+  <text class="t s" x="382" y="96">물품과 재료 모두</text>
+
+  <rect x="24" y="116" width="330" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="140">3. 부가가치 산정</text>
+  <text class="t s" x="40" y="160">생산, 가공, 제조 과정에서 생긴 것</text>
+  <rect x="366" y="116" width="330" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="382" y="140">4. 관세 환급, 감면</text>
+  <text class="t s" x="382" y="160">해당 물품에 대한 것</text>
+
+  <rect x="24" y="180" width="330" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="204">5. 원산지 표시</text>
+  <text class="t s" x="40" y="224">해당 물품의 표시</text>
+  <rect x="366" y="180" width="330" height="56" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="382" y="204">6. 수량별 차등협정관세</text>
+  <text class="t s" x="382" y="224">시행령 제3조에 따른 적용</text>
+
+  <rect x="24" y="244" width="330" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="268">7. 협정이 정한 대상</text>
+  <text class="t s" x="40" y="288">실행 관세율 등</text>
+  <rect x="366" y="244" width="330" height="56" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="382" y="268">8. 그 밖의 기초 사항</text>
+  <text class="t s" x="382" y="288">재정경제부령으로 정하는 것</text>
+
+  <text class="t s" x="24" y="336">출처: FTA관세법 제31조제1항, 시행령 제37조제1항 (2026년 5월 1일 시행)</text>
+</svg>

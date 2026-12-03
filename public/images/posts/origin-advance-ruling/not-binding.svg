@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 360" width="720" height="360" role="img" aria-label="사전심사 신청은 보정요구에 응하지 않았거나, 같은 물품에 원산지 조사가 진행 중이거나, 같은 사안에 불복절차가 진행 중이면 반려될 수 있습니다. 사전심사서를 받았더라도 수입신고 전에 사실이나 법령이 바뀌었거나, 신청인이 거짓 자료를 내거나 자료를 내지 않아 중대한 착오가 있거나, 같은 사안에 대한 최종결정이나 판결이 다르게 나오면 세관장은 사전심사서대로 적용하지 않을 수 있습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="360" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">사전심사가 막히거나 안 먹히는 경우</text>
+  <rect x="24" y="52" width="330" height="40" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="77">신청 반려 사유</text>
+  <rect x="366" y="52" width="330" height="40" rx="6" fill="#b4531a"/>
+  <text class="t w" x="382" y="77">사전심사서대로 안 되는 사유</text>
+
+  <rect x="24" y="100" width="330" height="64" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="126">20일 이내 보정요구에</text>
+  <text class="t s" x="40" y="146">응하지 않음</text>
+  <rect x="366" y="100" width="330" height="64" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="382" y="126">수입신고 전에 사실, 상황,</text>
+  <text class="t s" x="382" y="146">협정이나 법령이 바뀜</text>
+
+  <rect x="24" y="172" width="330" height="64" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="40" y="198">같은 물품에 원산지 조사가</text>
+  <text class="t s" x="40" y="218">진행 중</text>
+  <rect x="366" y="172" width="330" height="64" rx="6" fill="#f7f9fc"/>
+  <text class="t s" x="382" y="198">거짓 자료나 자료 미제출로</text>
+  <text class="t s" x="382" y="218">심사에 중대한 착오</text>
+
+  <rect x="24" y="244" width="330" height="64" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="40" y="270">같은 사안에 이의신청, 심판,</text>
+  <text class="t s" x="40" y="290">소송 등이 진행 중</text>
+  <rect x="366" y="244" width="330" height="64" rx="6" fill="#eaf0f6"/>
+  <text class="t s" x="382" y="270">같은 사안의 최종결정이나</text>
+  <text class="t s" x="382" y="290">판결이 다르게 나옴</text>
+
+  <text class="t s" x="24" y="340">출처: FTA관세법 제31조제3항, 시행령 제37조제3항, 제4항, 제6항</text>
+</svg>
