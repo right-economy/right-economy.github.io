@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 300" width="720" height="300" role="img" aria-label="한 해 동안 수입되는 같은 물품 가운데 적용수량까지는 한도수량내 협정관세율이라는 더 낮은 세율이 적용되고, 적용수량을 넘는 물량에는 그보다 높은 협정세율이 적용됩니다. 넘는 물량의 협정세율이 관세법 적용세율보다 같거나 높으면 관세법 세율을 우선합니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="300" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">같은 물품, 수량에 따라 두 세율</text>
+
+  <rect x="24" y="56" width="400" height="56" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="82">적용수량까지</text>
+  <text class="t w" x="40" y="102">한도수량내 협정관세율 (낮은 세율)</text>
+  <rect x="432" y="56" width="264" height="56" rx="6" fill="#b4531a"/>
+  <text class="t w" x="448" y="82">적용수량을 넘는 물량</text>
+  <text class="t w" x="448" y="102">더 높은 협정세율</text>
+
+  <text class="t s" x="24" y="136">연도별 세율, 적용기간, 적용수량은 협정의 수량기준에 따라 시행령 별표로 정함</text>
+
+  <rect x="24" y="152" width="672" height="92" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="178">넘는 물량의 협정세율이 관세법 적용세율 이상이면</text>
+  <text class="t s" x="40" y="200">관세법 제50조에 따른 적용세율을 우선 적용</text>
+  <text class="t s" x="40" y="222">두 세율이 같으면 수입자가 신청할 때 협정세율 적용 가능</text>
+
+  <text class="t s" x="24" y="282">출처: FTA관세법 제4조제1항, 제5조제1항, 시행령 제3조제1항, 제2항</text>
+</svg>

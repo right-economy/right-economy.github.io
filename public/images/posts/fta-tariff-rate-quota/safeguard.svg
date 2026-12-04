@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 320" width="720" height="320" role="img" aria-label="특정 농림축산물의 수입물량이 기준발동물량을 넘으면 양허세율보다 높은 특별긴급관세조치를 할 수 있고, 그 세율은 조치일 최혜국세율과 협정 발효 전날 최혜국세율 중 낮은 쪽을 넘지 못합니다. 유럽연합, 미국, 영국, 캐나다와의 협정에 따라 한도수량내 협정관세율을 적용받는 물품에는 특별긴급관세조치를 하지 않습니다. 유럽연합, 호주, 뉴질랜드, 영국산 중 조치 전 계약돼 운송 중인 물품은 제외됩니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="320" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">한도수량과 특별긴급관세조치</text>
+
+  <rect x="24" y="52" width="672" height="76" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="78">기준발동물량을 넘으면 (특정 농림축산물)</text>
+  <text class="t s" x="40" y="100">양허세율보다 높은 관세 부과 가능, 상한은 조치일 최혜국세율과</text>
+  <text class="t s" x="40" y="118">협정 발효 전날 최혜국세율 중 낮은 쪽</text>
+
+  <rect x="24" y="138" width="672" height="64" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="164">한도수량내 협정관세율 적용 물품은 조치 제외</text>
+  <text class="t w" x="40" y="186">유럽연합, 미국, 영국 협정 부록과 캐나다 협정 부속서</text>
+
+  <rect x="24" y="212" width="672" height="60" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="236">조치 전 계약돼 운송 중인 물품도 제외</text>
+  <text class="t s" x="40" y="258">유럽연합, 호주, 뉴질랜드, 영국산</text>
+
+  <text class="t s" x="24" y="302">출처: FTA관세법 제24조, 시행령 제30조제2항, 제7항, 제9항</text>
+</svg>
