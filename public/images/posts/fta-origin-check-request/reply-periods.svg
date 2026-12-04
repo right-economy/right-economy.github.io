@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 380" width="720" height="380" role="img" aria-label="주요 협정의 원산지 확인 회신기간입니다. 우리가 요청한 날부터 세는 경우 유럽연합, 영국, 튀르키예, 이스라엘 10개월, 미국 12개월, 유럽자유무역연합 15개월, 호주 증명서발급기관 30일과 30일 이내 연장입니다. 상대국이 접수한 날부터 세는 경우 중국 6개월, 페루 150일, RCEP와 캄보디아 90일, 아세안 2개월로 접수일부터 6개월까지 연장 가능합니다. 불가항력 등 사유가 있으면 6개월 범위에서 연장할 수 있습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="380" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">주요 협정의 회신기간</text>
+
+  <rect x="24" y="52" width="330" height="36" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="76">우리가 요청한 날부터</text>
+  <rect x="366" y="52" width="330" height="36" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="382" y="76">상대국이 접수한 날부터</text>
+
+  <rect x="24" y="96" width="330" height="36" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="120">유럽연합, 영국, 튀르키예, 이스라엘</text>
+  <text class="t b" x="300" y="120">10개월</text>
+  <rect x="24" y="132" width="330" height="36" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="156">미국</text>
+  <text class="t b" x="300" y="156">12개월</text>
+  <rect x="24" y="168" width="330" height="36" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="192">유럽자유무역연합(EFTA)</text>
+  <text class="t b" x="300" y="192">15개월</text>
+  <rect x="24" y="204" width="330" height="52" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="228">호주 증명서발급기관</text>
+  <text class="t b" x="300" y="228">30일</text>
+  <text class="t s" x="40" y="246">요청 시 30일 이내 연장</text>
+
+  <rect x="366" y="96" width="330" height="36" fill="#eaf0f6"/>
+  <text class="t b" x="382" y="120">중국</text>
+  <text class="t b" x="636" y="120">6개월</text>
+  <rect x="366" y="132" width="330" height="36" fill="#f7f9fc"/>
+  <text class="t b" x="382" y="156">페루</text>
+  <text class="t b" x="636" y="156">150일</text>
+  <rect x="366" y="168" width="330" height="36" fill="#eaf0f6"/>
+  <text class="t b" x="382" y="192">RCEP 당사국, 캄보디아</text>
+  <text class="t b" x="636" y="192">90일</text>
+  <rect x="366" y="204" width="330" height="52" fill="#f7f9fc"/>
+  <text class="t b" x="382" y="228">아세안 회원국</text>
+  <text class="t b" x="636" y="228">2개월</text>
+  <text class="t s" x="382" y="246">필요하면 접수일부터 6개월까지</text>
+
+  <rect x="24" y="268" width="672" height="56" rx="6" fill="#b4531a"/>
+  <text class="t w" x="40" y="292">불가항력, 불복절차 진행, 기관 귀책사유가 있으면</text>
+  <text class="t w" x="40" y="312">6개월 범위에서 추가 연장</text>
+
+  <text class="t s" x="24" y="356">출처: 시행규칙 제37조제1항, 제2항 (2026년 5월 1일 시행)</text>
+</svg>
