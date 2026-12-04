@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 340" width="720" height="340" role="img" aria-label="세관은 서류 제출이나 수입자 조사로 원산지 확인이 어렵거나 표본조사를 할 때 체약상대국 관세당국에 확인을 요청하고 수입자에게 그 사실을 알립니다. 회신이 오면 30일 안에 회신 내용을, 결정 후 30일 안에 결정 내용을 수입자에게 알립니다. 회신기간 안에 답이 없거나, 원산지가 다르게 확인되거나, 필요한 정보가 빠지면 협정관세를 적용하지 않을 수 있습니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="340" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">상대국 관세당국에 확인을 요청한 뒤</text>
+
+  <rect x="24" y="52" width="672" height="64" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="78">확인 요청 (요청서 + 원산지증빙서류 사본)</text>
+  <text class="t w" x="40" y="100">수입자에게 요청 사실 통지</text>
+
+  <rect x="24" y="126" width="330" height="140" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="152">회신이 오면</text>
+  <text class="t s" x="40" y="176">받은 날부터 30일 안에</text>
+  <text class="t s" x="40" y="194">회신 내용을 수입자에게</text>
+  <text class="t s" x="40" y="218">결정한 날부터 30일 안에</text>
+  <text class="t s" x="40" y="236">결정 내용을 수입자에게</text>
+
+  <rect x="366" y="126" width="330" height="140" rx="6" fill="#b4531a"/>
+  <text class="t w" x="382" y="152">협정관세 적용제한 가능</text>
+  <text class="t w" x="382" y="178">회신기간 안에 답이 없을 때</text>
+  <text class="t w" x="382" y="202">원산지가 다르게 확인될 때</text>
+  <text class="t w" x="382" y="226">확인에 필요한 정보가 빠졌을 때</text>
+
+  <text class="t s" x="24" y="296">협정에서 다르게 정한 경우는 협정을 따름</text>
+  <text class="t s" x="24" y="322">출처: FTA관세법 제19조, 제35조제1항제5호, 시행령 제16조</text>
+</svg>
