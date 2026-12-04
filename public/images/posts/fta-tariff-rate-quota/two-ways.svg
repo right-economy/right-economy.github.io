@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 330" width="720" height="330" role="img" aria-label="추천 방식은 주무부장관이나 위임받은 사람의 추천서를 수입신고 수리 전까지 세관장에게 내고, 보세구역에서 반출되지 않았으면 수리일부터 15일까지 낼 수 있습니다. 선착순 방식은 관세청장이 보세구역 장치 후 수입신고한 날 기준으로 배정하고, 적용수량에 이르는 날에는 그날 신고 수량에 비례해 나눕니다. 대상은 유럽연합산 넙치류, 미국산 넙치류 명태 민어, 뉴질랜드산 홍합 한도수량의 절반, 중국산 눈다랑어 소라 해파리, 재정경제부장관 고시 물품입니다.">
+  <style>
+    .t  { font-family: -apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif; }
+    .h  { font-size: 17px; font-weight: 700; fill: #1b2733; }
+    .b  { font-size: 14px; font-weight: 700; fill: #2a3542; }
+    .s  { font-size: 13px; fill: #5b6b7a; }
+    .w  { font-size: 15px; font-weight: 700; fill: #ffffff; }
+  </style>
+  <rect x="0" y="0" width="720" height="330" fill="#ffffff"/>
+  <text class="t h" x="24" y="34">한도수량을 받는 두 방식</text>
+
+  <rect x="24" y="52" width="330" height="36" rx="6" fill="#2f6fb5"/>
+  <text class="t w" x="40" y="76">추천 방식 (원칙)</text>
+  <rect x="366" y="52" width="330" height="36" rx="6" fill="#b4531a"/>
+  <text class="t w" x="382" y="76">선착순 방식</text>
+
+  <rect x="24" y="96" width="330" height="80" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="40" y="120">누가 정하나</text>
+  <text class="t s" x="40" y="142">주무부장관이나</text>
+  <text class="t s" x="40" y="160">그 위임을 받은 사람의 추천</text>
+  <rect x="366" y="96" width="330" height="80" rx="6" fill="#eaf0f6"/>
+  <text class="t b" x="382" y="120">누가 정하나</text>
+  <text class="t s" x="382" y="142">관세청장이 장치 후 수입신고일 순으로</text>
+  <text class="t s" x="382" y="160">마감일엔 그날 신고수량에 비례</text>
+
+  <rect x="24" y="184" width="330" height="98" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="40" y="208">언제까지</text>
+  <text class="t s" x="40" y="230">추천서를 수입신고 수리 전까지</text>
+  <text class="t s" x="40" y="248">보세구역 미반출이면</text>
+  <text class="t s" x="40" y="266">수리일부터 15일까지</text>
+  <rect x="366" y="184" width="330" height="98" rx="6" fill="#f7f9fc"/>
+  <text class="t b" x="382" y="208">대상</text>
+  <text class="t s" x="382" y="230">EU 넙치류, 미국 넙치류 명태 민어</text>
+  <text class="t s" x="382" y="248">뉴질랜드 홍합(한도의 절반)</text>
+  <text class="t s" x="382" y="266">중국 눈다랑어 소라 해파리, 고시 물품</text>
+
+  <text class="t s" x="24" y="312">출처: 시행령 제3조제1항, 제2항, 시행규칙 제3조제1항 (2026년 5월 1일 시행)</text>
+</svg>
